@@ -13,4 +13,6 @@ Feature: Compra de productos en Sauce Demo
    And hace clic en el botón de login
    Then el usuario debería ver el texto "Products" en la parte superior
 
+
+
  
